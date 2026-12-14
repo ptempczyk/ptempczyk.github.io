@@ -2,12 +2,13 @@
 <!--
 	Read Only by HTML5 UP	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)-->
-<html>
+<html lang="en">
   <head>
     <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <title>Piotr Tempczyk — AI Researcher at IDEAS</title>
     <meta name="description" content="Piotr Tempczyk, PhD. AI researcher and Sigma team leader at IDEAS Research Institute. Deep learning for financial markets, generative models and data geometry.">
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="https://ptempczyk.github.io/">
     <link rel="stylesheet" href="assets/css/main.css?v=20260908-3">
   </head>
   <body class="is-preload">
@@ -19,7 +20,7 @@
             IDEAS Research Institute<br>
             PhD in Computer Science</span></p>
       </header>
-      <nav id="nav">
+      <nav id="nav" aria-label="Main navigation">
         <ul>
           <li><a href="#aboutme" class="active">About me</a></li>
           <li><a href="#areaofinterest">Research interests</a></li>
@@ -30,14 +31,14 @@
       </nav>
       <footer>
         <ul class="icons">
-          <li><a href="https://twitter.com/PiotrTempczyk" target="_blank" class="icon brands fa-twitter"><span
-                class="label">Twitter</span></a></li>
-          <!--						<li><a href="https://www.facebook.com/piotrek.tempczyk"-->
-          <!--							   class="icon brands fa-facebook-square"><span class="label">Facebook</span></a></li>-->
-          <li><a href="https://medium.com/@piotr.tempczyk" target="_blank" class="icon brands fa-medium"><span
+          <li><a href="https://www.linkedin.com/in/piotr-tempczyk" target="_blank" class="icon brands fa-linkedin" aria-label="LinkedIn"><span
+                class="label">LinkedIn</span></a></li>
+          <li><a href="https://github.com/ptempczyk" target="_blank" class="icon brands fa-github" aria-label="GitHub"><span
+                class="label">GitHub</span></a></li>
+          <li><a href="https://x.com/PiotrTempczyk" target="_blank" class="icon brands fa-twitter" aria-label="X (Twitter)"><span
+                class="label">X (Twitter)</span></a></li>
+          <li><a href="https://medium.com/@piotr.tempczyk" target="_blank" class="icon brands fa-medium" aria-label="Medium"><span
                 class="label">Medium</span></a></li>
-          <li><a href="https://github.com/opium-sh/" target="_blank" class="icon brands fa-github"><span
-                class="label">Github</span></a></li>
         </ul>
       </footer>
     </section>
@@ -85,7 +86,6 @@
         <section id="areaofinterest">
           <div class="container">
             <h3>Research interests</h3>
-            <p></p>
             <ul class="feature-icons">
               <li class="icon solid fa-book">Deep learning for financial markets</li>
               <li class="icon solid fa-book">Machine learning for complex adaptive systems</li>
@@ -100,6 +100,9 @@
             <h3>Publications</h3>
             <p>Selected publications and research projects, including my doctoral
               research and collaborations:</p>
+            <p>Full publication lists:
+              <a href="https://scholar.google.com/citations?user=495wSpgAAAAJ" target="_blank">Google Scholar</a>
+              · <a href="https://dblp.org/pid/309/5757.html" target="_blank">DBLP</a>.</p>
             <div class="features">
               <article>
                 <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/286888e6329c0af52777830ce2af00a5-Abstract-Conference.html" target="_blank"
@@ -135,7 +138,7 @@
               </article>
 
               <article> <a href="https://arxiv.org/abs/2206.14882" target="_blank"
-                  class="image fit thumb"><img src="images/lidl.png" alt=""></a>
+                  class="image fit thumb"><img src="images/lidl.png" loading="lazy" alt="LIDL: Local Intrinsic Dimension Estimation Using Approximate Likelihood."></a>
                 <div class="inner">
                   <h4>LIDL: Local Intrinsic Dimension Estimation Using Approximate
                     Likelihood</h4>
@@ -148,10 +151,10 @@
 
               <article> <a href="https://proceedings.mlr.press/v176/wei22a.html" target="_blank"
                   class="image fit thumb"><img src="images/beetl.png"
-                    alt=""></a>
+                    loading="lazy" alt="NeurIPS 2021 BEETL competition on EEG transfer learning."></a>
                 <div class="inner">
                   <h4>NeurIPS 2021 BEETL Competition: Benchmarks for EEG Transfer Learning</h4>
-                  <p>We took 3-rd place in the competition with <a href="https://sliwy.github.io"
+                  <p>We took third place in the competition with <a href="https://sliwy.github.io"
                                                                    target="_blank">Maciej Śliwowski</a> and Vincent
                     Rouanne. Our work was presented during the talk at the NeurIPS 2021 BEETL competition workshop.</p>
                 </div>
@@ -189,7 +192,7 @@
               </article>
 
               <article> <a href="https://arxiv.org/abs/2207.13167" target="_blank"
-                  class="image fit thumb"><img src="images/ECE.png" alt=""></a>
+                  class="image fit thumb"><img src="images/ECE.png" loading="lazy" alt="One Simple Trick to Fix Your Bayesian Neural Network."></a>
                 <div class="inner">
                   <h4>One Simple Trick to Fix Your Bayesian Neural Network</h4>
                   <p><strong>Preprint, 2022</strong></p>
@@ -202,7 +205,7 @@
 
               <article> <a href="https://youtu.be/m1bJocu9u5s" target="_blank"
                   class="image fit thumb"><img src="images/rl.jpg"
-                    alt=""></a>
+                    loading="lazy" alt="Presentation: reinforcement learning based brain-computer interface."></a>
                 <div class="inner">
                   <h4>Reinforcement learning based brain-computer interface</h4>
                   <p>Joint work with <a href="https://sliwy.github.io" target="_blank">Maciej Śliwowski</a>.
@@ -218,23 +221,29 @@
             <h3>Teaching</h3>
             <p>These are the events and courses I was involved in: </p>
             <ul>
+              <li>Instructor for <a href="https://www.ideas.edu.pl/en/wydarzenia/uczenie-maszynowe-algorythmic-trading/"
+                  target="_blank">Machine Learning in Algorithmic Trading</a> at
+                IDEAS Research Institute (November 2026 – January 2027).</li>
               <li>Teaching assistant at <a href="https://www.eeml.eu/" target="_blank">EEML</a>
                 2020 summer school.</li>
               <li>Teaching assistant at the <a href="https://gsn.mimuw.edu.pl/"
                   target="_blank">Deep Neural Networks</a> course in years 2019,
                 2020 and 2021.</li>
-              <li>Teaching assistant at the <a href="https://usosweb.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazPrzedmiot&kod=1000-317bSML"
+              <li>Teaching assistant at the <a href="https://usosweb.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazPrzedmiot&amp;kod=1000-317bSML"
                   target="_blank">Statistical Machine Learning</a> course in year 2021.</li>
-              <li>Teaching assistant at the <a href="https://usosweb.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazPrzedmiot&prz_kod=1000-318bVR"
+              <li>Teaching assistant at the <a href="https://usosweb.uw.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazPrzedmiot&amp;prz_kod=1000-318bVR"
                   target="_blank">Visual Recognition Neural Networks</a> course in year 2022.</li>
             </ul>
-            <p></p>
           </div>
         </section>
         <section id="contact">
           <div class="container">
             <h3>Contact Me</h3>
             <p>Email: piotr.tempczyk at ideas.edu.pl</p>
+            <p><a href="https://www.linkedin.com/in/piotr-tempczyk" target="_blank">LinkedIn</a>
+              · <a href="https://github.com/ptempczyk" target="_blank">GitHub</a>
+              · <a href="https://orcid.org/0000-0001-6771-9325" target="_blank">ORCID</a>
+              · <a href="https://x.com/PiotrTempczyk" target="_blank">X (Twitter)</a></p>
           </div>
         </section>
       </div>
@@ -256,6 +265,6 @@
     <script src="assets/js/browser.min.js"></script>
     <script src="assets/js/breakpoints.min.js"></script>
     <script src="assets/js/util.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js?v=20261214"></script>
   </body>
 </html>
